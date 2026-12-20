@@ -53,7 +53,7 @@ mark{background:var(--mark);color:#000;border-radius:2px;padding:0 1px;}
 <body>
 <div class="top">
   <h1>力比多家教信息</h1>
-  <div class="meta">2026-12-20 · 共 0 单 · 支持科目、年级、区域、关键词组合搜索</div>
+  <div class="meta">2026-12-20 · 共 1 单 · 支持科目、年级、区域、关键词组合搜索</div>
 </div>
 <div class="searchwrap">
   <div class="searchbox">
@@ -69,12 +69,12 @@ mark{background:var(--mark);color:#000;border-radius:2px;padding:0 1px;}
   <div class="countbar"><span id="count"></span><span id="hint"></span></div>
   <div id="list"></div>
   <button id="more" type="button">加载更多</button>
-  <div id="empty" class="empty" hidden>2026-12-20 当天暂未提取到家教单（0 单）<span>当天群里没有可提取的家教单，或消息尚未更新</span></div>
-  <div class="footer">2026-12-20 · 共 0 单 · 数据内嵌，断网也能用</div>
+  <div id="empty" class="empty" hidden>没有找到匹配的单子<span>换个关键词，或去掉一个筛选条件试试</span></div>
+  <div class="footer">2026-12-20 · 共 1 单 · 数据内嵌，断网也能用</div>
 </main>
 <div id="toast" class="toast"></div>
 <script>
-var DATA = [];
+var DATA = [["多科", "学员地址：松江区松石苑11号302\n辅导科目：物理，政治（可以分两个老师）\n学员情况：女生高三，基础不怎么样，物理一点不会，冲刺合格考\n时间安排：一周两次（每科各两次）  一共上6-7次左右\n教员要求：都可以\n老师薪水：150/h"]];
 var ALIAS = {
   '小学': ['小学','一年级','二年级','三年级','四年级','五年级','六年级','小一','小二','小三','小四','小五','小六'],
   '初中': ['初中','初一','初二','初三','七年级','八年级','九年级','中考'],
